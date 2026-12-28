@@ -1,13 +1,101 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React + TS</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweets Bri | Handmade Brazilian brigadeiros near Indianapolis</title>
+<meta name="description" content="Handmade Brazilian brigadeiros, gift boxes and cakes in a jar, with delivery around Indianapolis. Order on WhatsApp.">
+<meta property="og:title" content="Sweets Bri">
+<meta property="og:description" content="Handmade Brazilian brigadeiros around Indianapolis.">
+<meta property="og:image" content="https://www.sweetsbri.com/assets/img/hero.jpg">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a href="#main"><img src="assets/img/logo.png" width="480" height="265" alt="Sweets Bri, home"></a>
+<nav aria-label="Main"><a href="#flavors">Flavors</a><a href="#menu">Prices</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/13176277534?text=Hi%21%20I%20would%20like%20to%20place%20an%20order.">Order</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div class="hero-text"><h1>Brazil’s party candy, rolled by hand in Indiana</h1>
+<p>Brigadeiros are soft, fudgy and gone in two bites. We make them in fifteen flavors and deliver around Indianapolis.</p>
+<div class="actions"><a class="btn" href="https://wa.me/13176277534?text=Hi%21%20I%20would%20like%20to%20place%20an%20order.">Order on WhatsApp</a><a class="btn ghost" href="#menu">See prices</a></div></div>
+<img src="assets/img/hero.jpg" srcset="assets/img/hero-800.jpg 800w, assets/img/hero.jpg 1400w" sizes="(max-width: 860px) 100vw, 50vw" width="1400" height="1050" alt="Chocolate, heart-shaped and rainbow-sprinkle brigadeiros in a tray" fetchpriority="high">
+</div></section>
+<section class="flavors" id="flavors"><div class="wrap">
+<h2>Pick your flavors</h2><p class="lead">Choose a tray and tap the flavors you want. We’ll write the WhatsApp message for you. Rainbow comes in white or milk chocolate.</p>
+<form id="tray">
+<fieldset class="sizes"><legend>Tray size</legend>
+<label><input type="radio" name="size" value="Small" data-max="1" data-price="35"><span><strong>Small, $35</strong>20 pieces, 1 flavor</span></label>
+<label><input type="radio" name="size" value="Medium" data-max="2" data-price="55" checked><span><strong>Medium, $55</strong>35 pieces, up to 2 flavors</span></label>
+<label><input type="radio" name="size" value="Large" data-max="4" data-price="130"><span><strong>Large, $130</strong>86 pieces, up to 4 flavors</span></label>
+</fieldset>
+<fieldset><legend>Flavors</legend>
+<ul>
+<li><label style="--c:#5a3423"><input type="checkbox" name="flavor" value="Milk Chocolate"><span>Milk Chocolate</span></label></li>
+<li><label style="--c:#f3e3c0"><input type="checkbox" name="flavor" value="White Chocolate"><span>White Chocolate</span></label></li>
+<li><label style="--c:linear-gradient(120deg,#5a3423 50%,#f3e3c0 50%)"><input type="checkbox" name="flavor" value="White and Milk Chocolate"><span>White and Milk Chocolate</span></label></li>
+<li><label style="--c:#8b6552"><input type="checkbox" name="flavor" value="Milk Chocolate with Coconut"><span>Milk Chocolate with Coconut</span></label></li>
+<li><label style="--c:#f7f1e4"><input type="checkbox" name="flavor" value="Coconut"><span>Coconut</span></label></li>
+<li><label style="--c:#fbeecb"><input type="checkbox" name="flavor" value="Milk Nido"><span>Milk Nido</span></label></li>
+<li><label style="--c:#d8e88a"><input type="checkbox" name="flavor" value="Lemon"><span>Lemon</span></label></li>
+<li><label style="--c:#ef7f9b"><input type="checkbox" name="flavor" value="Strawberry"><span>Strawberry</span></label></li>
+<li><label style="--c:#a9d3a0"><input type="checkbox" name="flavor" value="Grape Surprise"><span>Grape Surprise</span></label></li>
+<li><label style="--c:#d8493f"><input type="checkbox" name="flavor" value="Cream Cheese with Guava"><span>Cream Cheese with Guava</span></label></li>
+<li><label style="--c:#93a83c"><input type="checkbox" name="flavor" value="Pistachio"><span>Pistachio</span></label></li>
+<li><label style="--c:#cf9d5c"><input type="checkbox" name="flavor" value="Peanut"><span>Peanut</span></label></li>
+<li><label style="--c:#94613a"><input type="checkbox" name="flavor" value="Pecan"><span>Pecan</span></label></li>
+<li><label style="--c:#ad6a3a"><input type="checkbox" name="flavor" value="Cinnamon"><span>Cinnamon</span></label></li>
+<li><label style="--c:conic-gradient(#ef7f9b,#f6c453,#5cc3c1,#7b2f78,#ef7f9b)"><input type="checkbox" name="flavor" value="Rainbow"><span>Rainbow</span></label></li>
+</ul></fieldset>
+<div class="summary"><p id="status" role="status">Medium tray, $55. Choose up to 2 flavors.</p>
+<a class="btn" id="send" href="https://wa.me/13176277534?text=Hi%21%20I%20would%20like%20to%20order%20a%20brigadeiro%20tray.">Send this order on WhatsApp</a></div>
+</form></div></section>
+<section class="menu" id="menu"><div class="wrap">
+<h2>Trays, boxes and jars</h2>
+<div class="trays"><img src="assets/img/tray.jpg" width="900" height="676" alt="Large covered tray of assorted brigadeiros" loading="lazy">
+<div><h3>Brigadeiro trays</h3><dl class="prices">
+<div><dt>Small<small>20 pieces, 1 flavor</small></dt><dd>$35</dd></div>
+<div><dt>Medium<small>35 pieces, up to 2 flavors</small></dt><dd>$55</dd></div>
+<div><dt>Large<small>86 pieces, up to 4 flavors</small></dt><dd>$130</dd></div>
+</dl><a class="btn" href="#flavors">Build your tray</a></div></div>
+<ul class="more">
+<li><img src="assets/img/gift-box.jpg" width="900" height="676" alt="Clear gift box of nine brigadeiros with the Sweets Bri label" loading="lazy"><div><h3>Gift boxes</h3><p>Three sizes, packed with milk chocolate, Two Lovers, White Crunch and coconut.</p><p class="price">$10, $20 or $40</p><a href="https://wa.me/13176277534?text=Hi%21%20I%20would%20like%20to%20order%20a%20gift%20box.">Order gift boxes</a></div></li>
+<li><img src="assets/img/cake-jars.jpg" width="900" height="676" alt="Brazilian carrot cake layered with chocolate in clear jars" loading="lazy"><div><h3>Cakes in a jar</h3><p>Ten 5.5 oz jars. Choose chocolate, red velvet, vanilla or Brazilian carrot cake, filled with milk chocolate, white chocolate, coconut or dulce de leche.</p><p class="price">$65</p><a href="https://wa.me/13176277534?text=Hi%21%20I%20would%20like%20to%20order%20cakes%20in%20a%20jar.">Order cakes in a jar</a></div></li>
+<li><img src="assets/img/cups.jpg" width="900" height="676" alt="Rows of small chocolate brigadeiro cups with sprinkles" loading="lazy"><div><h3>Brigadeiro cups</h3><p>Twenty 1.4 oz cups to eat with a spoon, in milk chocolate, white chocolate or strawberry.</p><p class="price">$50</p><a href="https://wa.me/13176277534?text=Hi%21%20I%20would%20like%20to%20order%20brigadeiro%20cups.">Order brigadeiro cups</a></div></li>
+</ul>
+<div class="notes"><p><strong>Delivery:</strong> $25, around the Indianapolis area only.</p>
+<p><strong>Allergies:</strong> our brigadeiros are made without gluten or egg, except White Crunch, whose sprinkles contain gluten. Please tell us about any allergy before you order.</p></div>
+</div></section>
+<section id="gallery"><div class="wrap"><h2>From our kitchen</h2>
+<div class="grid">
+<img src="assets/img/gallery-mix.jpg" width="900" height="676" alt="Tray of brigadeiros in several colors" loading="lazy" class="big">
+<img src="assets/img/gallery-pistachio.jpg" width="900" height="676" alt="Brigadeiro coated in chopped pistachio" loading="lazy">
+<img src="assets/img/gallery-guava.jpg" width="900" height="676" alt="Pale brigadeiro topped with a red heart" loading="lazy">
+<img src="assets/img/gallery-chocolate.jpg" width="900" height="676" alt="Chocolate brigadeiro covered in sprinkles" loading="lazy">
+<img src="assets/img/gallery-flower.jpg" width="900" height="676" alt="Brigadeiro inside a rose-gold paper flower" loading="lazy">
+<img src="assets/img/molded.jpg" width="900" height="676" alt="Flower-shaped molded candies in pink and yellow" loading="lazy">
+<img src="assets/img/easter-egg.jpg" width="900" height="676" alt="Chocolate egg shell filled with brigadeiros" loading="lazy">
+<img src="assets/img/gallery-hearts.jpg" width="900" height="676" alt="Heart-shaped candies beside chocolate brigadeiros" loading="lazy">
+<img src="assets/img/gallery-roses.jpg" width="900" height="676" alt="Rose-shaped candies in a mixed tray" loading="lazy">
+</div></div></section>
+<section class="about" id="about"><div class="wrap">
+<div><h2>A family recipe for making friends</h2>
+<p>Our family moved from Brazil to Indianapolis in 2012. Ellen began making brigadeiros for new friends, and the hobby grew into Sweets Bri.</p>
+<p>In Brazil, no birthday is complete without them. The classic is simple: condensed milk, cocoa and butter, cooked until thick, then rolled in chocolate sprinkles.</p></div>
+<img src="assets/img/label.jpg" width="1100" height="826" alt="Sweets Bri label resting on a tray of brigadeiros" loading="lazy">
+</div></section>
+<section class="contact" id="contact"><div class="wrap">
+<div><h2>Planning something sweet?</h2><p class="lead">Send us the date, the number of guests and the flavors you like.</p><a class="btn" href="https://wa.me/13176277534?text=Hi%21%20I%20would%20like%20to%20place%20an%20order.">Message us on WhatsApp</a><a class="btn ghost" href="tel:+13176277534">Call Ellen</a></div>
+<dl><dt>Ellen Santos</dt><dd><a href="tel:+13176277534">(317) 627-7534</a></dd><dt>Based in</dt><dd>Zionsville, Indiana</dd><dt>Follow along</dt><dd><a href="https://www.facebook.com/sweetsbri">Facebook</a></dd></dl>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Sweets Bri</span><span>Handmade Brazilian treats</span></div></footer>
+<script src="script.js" defer></script>
+</body></html>
